@@ -1,0 +1,849 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>关注爆料活动_爆料线索征集_活动资讯追踪</title>
+<meta name="description" content="关注爆料活动官方平台，提供爆料线索征集、活动日程发布、爆料人权益说明与资讯追踪，助力品牌与公众建立透明可信的沟通渠道。">
+<meta name="keywords" content="关注爆料活动,爆料线索,活动资讯,爆料征集,爆料人权益">
+<meta name="author" content="关注爆料活动">
+<meta property="og:title" content="关注爆料活动_爆料线索征集_活动资讯追踪">
+<meta property="og:description" content="关注爆料活动官方平台，提供爆料线索征集、活动日程发布、爆料人权益说明与资讯追踪。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --primary:#1f5f8b;
+  --primary-deep:#123a56;
+  --primary-soft:#e6f0f7;
+  --accent:#e07a3f;
+  --accent-soft:#fdeee4;
+  --ink:#16242f;
+  --ink-2:#42576a;
+  --line:#d5e1ea;
+  --bg:#f6f9fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 30px rgba(30,80,120,.10);
+  --shadow-hover:0 16px 44px rgba(30,80,120,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.95rem,.9rem + .25vw,1.05rem);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:700}
+h1{font-size:clamp(1.8rem,1.2rem + 2.6vw,3rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,1.05rem + 1.3vw,2rem)}
+h3{font-size:clamp(1.05rem,.95rem + .55vw,1.3rem)}
+p{margin:0 0 1em}
+ul{margin:0;padding:0;list-style:none}
+.container{width:min(1180px,92vw);margin:0 auto}
+.wrap{padding:clamp(2.2rem,1.4rem + 3vw,4.4rem) 0}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--primary);background:var(--primary-soft);
+  padding:.35rem .9rem;border-radius:999px;font-weight:700;margin-bottom:1rem;
+}
+.section-head{max-width:62ch;margin-bottom:2rem}
+.section-head p{color:var(--ink-2);margin-bottom:0}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(246,249,251,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{
+  font-weight:800;font-size:clamp(1.05rem,.95rem + .4vw,1.3rem);
+  color:var(--primary-deep);letter-spacing:.06em;white-space:nowrap;
+  display:flex;align-items:center;gap:.55rem;
+}
+.logo .dot{
+  width:.62em;height:.62em;border-radius:50%;
+  background:linear-gradient(135deg,var(--accent),#f2a35f);
+  box-shadow:0 0 0 4px var(--accent-soft);
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--card);
+  color:var(--ink);border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;
+}
+.nav-links{display:flex;gap:.35rem;align-items:center;flex-wrap:wrap}
+.nav-links a{
+  padding:.45rem .85rem;border-radius:999px;font-size:.94rem;color:var(--ink-2);
+  transition:background .25s,color .25s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--primary-soft);color:var(--primary-deep)}
+.nav-links a.cta{
+  background:var(--primary);color:#fff;font-weight:600;
+}
+.nav-links a.cta:hover,.nav-links a.cta:focus-visible{background:var(--primary-deep);color:#fff}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{
+  outline:3px solid rgba(224,122,63,.55);outline-offset:2px;
+}
+
+/* ===== Hero ===== */
+.hero{
+  background:
+    radial-gradient(1200px 480px at 88% -10%,rgba(224,122,63,.20),transparent 62%),
+    linear-gradient(160deg,#eaf3f9 0%,#f6f9fb 55%,#eef5f9 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,3vw,3rem);
+  align-items:center;padding:clamp(2rem,1.5rem + 3vw,4.2rem) 0;
+}
+.hero-copy .lead{font-size:clamp(1rem,.95rem + .35vw,1.18rem);color:var(--ink-2);max-width:52ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin:1.4rem 0 1.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  padding:.78rem 1.5rem;border-radius:999px;font-weight:600;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .25s,background .25s,color .25s;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 8px 22px rgba(31,95,139,.28)}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--primary-deep);transform:translateY(-2px)}
+.btn-ghost{background:var(--card);color:var(--primary-deep);border-color:var(--line)}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--primary);transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;padding-top:1.2rem;border-top:1px dashed var(--line)}
+.hero-stats div strong{display:block;font-size:clamp(1.3rem,1.1rem + 1vw,1.9rem);color:var(--primary-deep);line-height:1.2}
+.hero-stats div span{font-size:.84rem;color:var(--ink-2)}
+.hero-figure{
+  position:relative;border-radius:24px;overflow:hidden;box-shadow:var(--shadow);
+  border:6px solid #fff;background:#dce9f2;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;right:1rem;
+  background:rgba(18,58,86,.86);color:#eaf3f9;border-radius:14px;
+  padding:.75rem 1rem;font-size:.85rem;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  backdrop-filter:blur(6px);
+}
+.hero-badge b{color:#ffd9bd}
+
+/* ===== Cards / Grid ===== */
+.grid{display:grid;gap:clamp(1rem,2vw,1.6rem)}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(1.1rem,1rem + .6vw,1.6rem);
+  box-shadow:0 2px 10px rgba(30,80,120,.05);
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#b9d2e3}
+.card h3{color:var(--primary-deep);margin-bottom:.45rem}
+.card p{color:var(--ink-2);margin-bottom:0;font-size:.96rem}
+.card .num{
+  display:inline-flex;width:2.3rem;height:2.3rem;border-radius:12px;align-items:center;justify-content:center;
+  background:var(--accent-soft);color:#a9501c;font-weight:800;margin-bottom:.8rem;
+}
+
+/* ===== Timeline ===== */
+.agenda{display:grid;gap:1rem}
+.agenda-item{
+  display:grid;grid-template-columns:150px 1fr auto;gap:1rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:14px;
+  padding:1rem 1.2rem;transition:border-color .25s,box-shadow .25s;
+}
+.agenda-item:hover{border-color:#b9d2e3;box-shadow:var(--shadow)}
+.agenda-date{
+  font-weight:800;color:var(--primary-deep);font-variant-numeric:tabular-nums;
+  border-right:2px solid var(--primary-soft);padding-right:1rem;
+}
+.agenda-date small{display:block;font-weight:500;color:var(--ink-2);font-size:.8rem}
+.agenda-body h3{margin-bottom:.2rem;font-size:1.05rem}
+.agenda-body p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.tag{
+  display:inline-block;font-size:.78rem;padding:.22rem .7rem;border-radius:999px;
+  background:var(--primary-soft);color:var(--primary-deep);font-weight:600;white-space:nowrap;
+}
+.tag.warm{background:var(--accent-soft);color:#a9501c}
+
+/* ===== Filter / Search ===== */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem;
+}
+.search-box{display:flex;gap:.5rem;flex:1 1 280px;max-width:460px}
+.search-box input{
+  flex:1;padding:.7rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--card);font-size:.95rem;color:var(--ink);font-family:inherit;
+}
+.search-box input::placeholder{color:#8fa3b3}
+.search-box button{
+  padding:.7rem 1.3rem;border-radius:999px;border:none;background:var(--primary);color:#fff;
+  font-weight:600;cursor:pointer;font-family:inherit;transition:background .25s;
+}
+.search-box button:hover{background:var(--primary-deep)}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  padding:.42rem .95rem;border-radius:999px;font-size:.86rem;cursor:pointer;font-family:inherit;
+  transition:background .22s,color .22s,border-color .22s;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-deep)}
+.chip[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:#fff;font-weight:600}
+.result-note{font-size:.86rem;color:var(--ink-2);margin-bottom:1rem}
+.case-card{display:flex;flex-direction:column;overflow:hidden;padding:0}
+.case-card .thumb{aspect-ratio:16/10;background:#dce9f2;overflow:hidden}
+.case-card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.case-card:hover .thumb img{transform:scale(1.06)}
+.case-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.case-body .meta{font-size:.8rem;color:var(--ink-2);margin-bottom:.5rem;display:flex;gap:.6rem;flex-wrap:wrap}
+.case-body p{flex:1;font-size:.94rem}
+.case-actions{display:flex;gap:.6rem;align-items:center;margin-top:.9rem;flex-wrap:wrap}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);
+  background:var(--card);color:var(--ink-2);border-radius:999px;padding:.4rem .85rem;
+  font-size:.84rem;cursor:pointer;font-family:inherit;transition:all .22s;
+}
+.icon-btn:hover{border-color:var(--primary);color:var(--primary-deep)}
+.icon-btn.liked{background:#fdecef;border-color:#f3a6b6;color:#b6324d;font-weight:600}
+.icon-btn.saved{background:var(--primary-soft);border-color:#a9c9de;color:var(--primary-deep);font-weight:600}
+.icon-btn[aria-pressed="true"]{font-weight:600}
+.empty-state{
+  grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--ink-2);
+  border:1px dashed var(--line);border-radius:var(--radius);background:var(--card);
+}
+
+/* ===== Feature split ===== */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.6rem,3vw,3rem);align-items:center}
+.split figure{margin:0;border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:6px solid #fff}
+.split figure img{aspect-ratio:5/4;object-fit:cover;width:100%}
+.check-list li{
+  position:relative;padding-left:1.8rem;margin-bottom:.95rem;color:var(--ink-2);
+}
+.check-list li::before{
+  content:"";position:absolute;left:0;top:.55em;width:.62rem;height:.62rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--primary),#3d8bbd);
+}
+.check-list li strong{color:var(--ink)}
+
+/* ===== FAQ ===== */
+.faq{display:grid;gap:.8rem;max-width:900px;margin:0 auto}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-item:hover{border-color:#b9d2e3}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--primary-deep);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q .arrow{transition:transform .3s;color:var(--accent);font-size:1.1rem;flex:none}
+.faq-q[aria-expanded="true"] .arrow{transform:rotate(45deg)}
+.faq-a{padding:0 1.2rem;max-height:0;overflow:hidden;transition:max-height .35s ease,padding .35s ease}
+.faq-a p{color:var(--ink-2);font-size:.95rem;margin-bottom:1rem}
+
+/* ===== CTA band ===== */
+.band{
+  background:linear-gradient(135deg,var(--primary-deep),#1f5f8b 60%,#2a76a8);
+  color:#eaf3f9;border-radius:24px;padding:clamp(1.8rem,1.2rem + 3vw,3.2rem);
+  display:grid;grid-template-columns:1.4fr 1fr;gap:1.6rem;align-items:center;
+}
+.band h2{color:#fff}
+.band p{color:#cfe2ef;margin-bottom:1.2rem}
+.band-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.band .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.35)}
+.band .btn-ghost:hover{background:rgba(255,255,255,.22);border-color:#fff}
+.band .btn-primary{background:var(--accent);box-shadow:0 8px 22px rgba(0,0,0,.22)}
+.band .btn-primary:hover{background:#c9692f}
+
+/* ===== Footer ===== */
+.site-footer{background:#123a56;color:#b9d0e0;padding:clamp(2rem,1.5rem + 2vw,3rem) 0 1.5rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer p{font-size:.9rem;color:#9fbcd0;max-width:42ch}
+.site-footer li{margin-bottom:.5rem;font-size:.9rem}
+.site-footer a{color:#b9d0e0;transition:color .2s}
+.site-footer a:hover{color:#ffd9bd}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:.8rem;font-size:.84rem;color:#8fadc2;
+}
+
+/* ===== Floating & toast ===== */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:var(--primary-deep);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;box-shadow:0 12px 34px rgba(0,0,0,.25);opacity:0;pointer-events:none;
+  transition:opacity .3s,transform .3s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;z-index:110;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:1px solid var(--line);
+  background:var(--card);color:var(--primary-deep);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--primary);color:#fff;border-color:var(--primary)}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-figure{order:-1}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav-links{
+    display:none;position:absolute;left:4vw;right:4vw;top:100%;margin-top:.5rem;
+    flex-direction:column;align-items:stretch;background:var(--card);
+    border:1px solid var(--line);border-radius:16px;padding:.6rem;box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem 1rem;border-radius:12px}
+  .nav-links a.cta{text-align:center}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .band{grid-template-columns:1fr}
+  .agenda-item{grid-template-columns:1fr;gap:.6rem;align-items:flex-start}
+  .agenda-date{border-right:none;border-left:3px solid var(--accent);padding:0 0 0 .8rem}
+  .hero-stats{gap:1.2rem}
+  .footer-grid{grid-template-columns:1fr}
+  .to-top{right:.9rem;bottom:1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-bar">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>关注爆料活动</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰</button>
+    <nav id="navLinks" class="nav-links" aria-label="主导航">
+      <a href="#about">活动定位</a>
+      <a href="#agenda">近期日程</a>
+      <a href="#cases">爆料案例</a>
+      <a href="#rights">爆料人权益</a>
+      <a href="#faq">常见问答</a>
+      <a href="#join" class="cta">参与爆料</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">2026 · 线索征集进行中</span>
+        <h1 id="heroTitle">关注爆料活动，让真实线索被看见</h1>
+        <p class="lead">关注爆料活动是一个面向公众与品牌的开放式线索征集平台。我们把分散在日常生活中的真实发现、行业观察与消费体验，整理成可核查、可追踪的活动线索，通过公开日程、案例档案与权益保障机制，让每一次关注都有回应。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#cases">查看爆料案例</a>
+          <a class="btn btn-ghost" href="#join">提交我的线索</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>318</strong><span>本轮征集线索</span></div>
+          <div><strong>46</strong><span>已公开案例</span></div>
+          <div><strong>92%</strong><span>线索受理响应率</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1000&q=70" alt="关注爆料活动团队成员在会议室讨论线索核查进度" loading="eager">
+        <figcaption class="hero-badge">
+          <span>本轮主题：<b>日常消费与服务体验</b></span>
+          <span>截止 <b>2026/12/31</b></span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="wrap" aria-labelledby="aboutTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">活动定位</span>
+        <h2 id="aboutTitle">为什么值得长期关注爆料活动</h2>
+        <p>爆料不是情绪的出口，而是信息核验的起点。关注爆料活动把“收集—核实—反馈—公示”拆成四个可见环节，让参与者知道自己的线索走到了哪一步，也让公众在阅读案例时看清事实边界。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="num" aria-hidden="true">01</span>
+          <h3>线索可追溯</h3>
+          <p>每条提交都会生成独立编号与时间戳，核查过程保留节点记录。参与者可凭编号查询处理进度，避免线索石沉大海，也让后续跟进有据可依。</p>
+        </article>
+        <article class="card">
+          <span class="num" aria-hidden="true">02</span>
+          <h3>信息披露有边界</h3>
+          <p>公开案例只呈现经交叉验证的部分，涉及个人隐私、商业机密的内容一律做脱敏处理。我们坚持以可公开的事实为依据，不放大未经证实的推测。</p>
+        </article>
+        <article class="card">
+          <span class="num" aria-hidden="true">03</span>
+          <h3>回应机制成闭环</h3>
+          <p>线索进入核实队列后，相关方享有陈述与补充材料的机会。处理结论会以简明摘要形式回执给提交者，形成双向沟通而非单方指控。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Agenda -->
+  <section id="agenda" class="wrap" aria-labelledby="agendaTitle" style="padding-top:0">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">近期日程</span>
+        <h2 id="agendaTitle">2026年冬季爆料活动安排</h2>
+        <p>以下日程为关注爆料活动本轮公开安排，包含线索征集窗口、集中核查期与结果公示时间，可按需安排参与节奏。</p>
+      </div>
+      <div class="agenda">
+        <article class="agenda-item">
+          <div class="agenda-date">12/05<small>已结束</small></div>
+          <div class="agenda-body">
+            <h3>线索征集启动日</h3>
+            <p>开放日常消费、服务履约、居家安全三类线索入口，当日收到有效提交 74 条。</p>
+          </div>
+          <span class="tag">征集</span>
+        </article>
+        <article class="agenda-item">
+          <div class="agenda-date">12/12<small>核查中</small></div>
+          <div class="agenda-body">
+            <h3>第一批线索交叉核验</h3>
+            <p>对涉及服务承诺与收费明细的线索进行材料比对，核验周期约 10 个工作日。</p>
+          </div>
+          <span class="tag warm">核查</span>
+        </article>
+        <article class="agenda-item">
+          <div class="agenda-date">12/20<small>进行中</small></div>
+          <div class="agenda-body">
+            <h3>参与者线上答疑场</h3>
+            <p>集中回应关于提交材料规范、匿名保护与进度查询的提问，形成问答归档。</p>
+          </div>
+          <span class="tag">答疑</span>
+        </article>
+        <article class="agenda-item">
+          <div class="agenda-date">12/31<small>即将截止</small></div>
+          <div class="agenda-body">
+            <h3>本轮线索截止与归档</h3>
+            <p>当日 24:00 前提交的线索纳入当期处理；逾期线索顺延至下一轮征集窗口。</p>
+          </div>
+          <span class="tag warm">截止</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cases with filter / search / like / save / copy -->
+  <section id="cases" class="wrap" aria-labelledby="casesTitle" style="padding-top:0">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">爆料案例</span>
+        <h2 id="casesTitle">已公开的关注爆料活动案例档案</h2>
+        <p>下方档案来自关注爆料活动已完成的核查流程，内容经脱敏后公开。可使用标签筛选或关键词搜索，快速定位你关心的场景。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="caseSearch" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索爆料案例</label>
+          <input id="caseSearch" type="search" placeholder="搜索案例关键词，如 收费、维修、配送…" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="filters" role="group" aria-label="案例标签筛选">
+          <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-filter="消费" aria-pressed="false">消费</button>
+          <button class="chip" type="button" data-filter="服务" aria-pressed="false">服务</button>
+          <button class="chip" type="button" data-filter="居家" aria-pressed="false">居家</button>
+          <button class="chip" type="button" data-filter="出行" aria-pressed="false">出行</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite">当前展示 4 条公开案例</p>
+
+      <div class="grid grid-2" id="caseGrid">
+
+        <article class="card case-card" data-tags="消费 服务" data-title="预付卡退款流程不清">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=70" alt="消费者在柜台前核对预付卡退款凭证" loading="lazy">
+          </div>
+          <div class="case-body">
+            <div class="meta"><span>编号 B-2026-011</span><span>·</span><span>消费 / 服务</span></div>
+            <h3>预付卡退款流程不清</h3>
+            <p>多名参与者反映同一门店退款规则前后表述不一致。关注爆料活动核验比对后，促成门店在显著位置公示退款步骤与时限，并保留查询入口。</p>
+            <div class="case-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false" data-like="0"><span aria-hidden="true">♥</span> 有帮助 <b class="count">128</b></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-copy="关注爆料活动案例 B-2026-011：预付卡退款流程不清">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card case-card" data-tags="服务 居家" data-title="上门维修报价加项">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=800&q=70" alt="维修人员在住宅内检查设备并出示收费明细" loading="lazy">
+          </div>
+          <div class="case-body">
+            <div class="meta"><span>编号 B-2026-014</span><span>·</span><span>服务 / 居家</span></div>
+            <h3>上门维修报价加项</h3>
+            <p>线索集中指向服务中途增加收费项目且未事先告知。经核查确认存在告知不充分情形，相关方补充了事前确认单，明确加项需经用户书面同意。</p>
+            <div class="case-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false" data-like="0"><span aria-hidden="true">♥</span> 有帮助 <b class="count">96</b></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-copy="关注爆料活动案例 B-2026-014：上门维修报价加项">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card case-card" data-tags="居家 消费" data-title="家装材料规格与约定不符">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=70" alt="业主在家装现场对照图纸核对板材规格" loading="lazy">
+          </div>
+          <div class="case-body">
+            <div class="meta"><span>编号 B-2026-019</span><span>·</span><span>居家 / 消费</span></div>
+            <h3>家装材料规格与约定不符</h3>
+            <p>参与者提供了合同附件与现场照片的对比材料。核查组确认部分材料规格存在差异，已推动更换并按约定标准重新验收，形成可复用的对账清单。</p>
+            <div class="case-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false" data-like="0"><span aria-hidden="true">♥</span> 有帮助 <b class="count">74</b></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-copy="关注爆料活动案例 B-2026-019：家装材料规格与约定不符">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card case-card" data-tags="出行 服务" data-title="配送时效承诺与实际偏差">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=800&q=70" alt="配送员在小区门口核对包裹信息并向收件人说明时效" loading="lazy">
+          </div>
+          <div class="case-body">
+            <div class="meta"><span>编号 B-2026-023</span><span>·</span><span>出行 / 服务</span></div>
+            <h3>配送时效承诺与实际偏差</h3>
+            <p>多条线索反映同一线路的在途时间显著超出页面承诺。经数据比对后，平台方更新了时效展示方式，增加延误提示与补偿申请入口。</p>
+            <div class="case-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false" data-like="0"><span aria-hidden="true">♥</span> 有帮助 <b class="count">112</b></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-copy="关注爆料活动案例 B-2026-023：配送时效承诺与实际偏差">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Rights -->
+  <section id="rights" class="wrap" aria-labelledby="rightsTitle" style="padding-top:0">
+    <div class="container split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=900&q=70" alt="参与者在关注爆料活动说明会现场阅读线索保护条款" loading="lazy">
+      </figure>
+      <div>
+        <span class="eyebrow">爆料人权益</span>
+        <h2 id="rightsTitle">提交线索之前，你需要知道的事</h2>
+        <p>关注爆料活动把参与者的安全与主动权放在前面。只要你按规范提交，线索的每一步处理都会留痕，你的身份信息也只在必要范围内被接触。</p>
+        <ul class="check-list">
+          <li><strong>匿名可选。</strong>提交时可选择不公开任何身份信息，仅保留用于回执的唯一联系渠道。</li>
+          <li><strong>材料最小化。</strong>只需提供与线索直接相关的凭证，无需上传无关的个人资料。</li>
+          <li><strong>进度可查。</strong>每条线索都有编号与状态，受理、核查、回执三个阶段均可查询。</li>
+          <li><strong>撤回机制。</strong>在核查未完成前，参与者可申请撤回线索并停止后续处理。</li>
+          <li><strong>反骚扰承诺。</strong>对任何形式的报复、施压行为，平台提供记录留存与升级处理通道。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="wrap" aria-labelledby="faqTitle" style="padding-top:0">
+    <div class="container">
+      <div class="section-head" style="margin-left:auto;margin-right:auto;text-align:center">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faqTitle">关于关注爆料活动的四个高频问题</h2>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">什么样的线索更容易被受理？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>包含明确时间、地点、对象与可核查凭证的线索优先进入核实队列。信息越具体，交叉验证所需的往返次数越少，处理周期也越短。仅做情绪描述、缺少基本要素的提交，会收到补充材料提示。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">关注爆料活动会公开我的身份吗？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>不会。公开案例只会展示经脱敏的事实描述与处理结果，不会出现提交者姓名、联系方式、住址或可反向识别的细节。若案例涉及唯一性较强的场景，我们会在发布前再次征询是否同意。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">一条线索多久能得到回执？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>受理确认一般在 3 个工作日内完成，交叉核验视材料完整度约为 10 至 20 个工作日。若期间需要补充说明，系统会以编号形式推送提示，参与者可随时查询当前所处阶段。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">被爆料的一方可以回应吗？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以，而且这是流程的必要一环。相关方在核实期内享有陈述、举证与补充材料的机会，其说明会与原始线索一并进入核验记录，最终摘要会体现双方关键主张，避免单方面结论。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="join" class="wrap" style="padding-top:0" aria-labelledby="joinTitle">
+    <div class="container">
+      <div class="band">
+        <div>
+          <h2 id="joinTitle">把你的发现，交给关注爆料活动</h2>
+          <p>本轮征集将于 2026 年 12 月 31 日 24:00 截止。无论是一条清晰的消费凭证，还是一段服务过程的完整记录，只要事实明确、材料可查，都值得被认真对待。</p>
+          <div class="band-actions">
+            <button class="btn btn-primary" type="button" id="joinBtn">填写参与意向</button>
+            <button class="btn btn-ghost" type="button" id="shareBtn">分享活动信息</button>
+          </div>
+        </div>
+        <div style="background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);border-radius:18px;padding:1.2rem 1.3rem">
+          <h3 style="color:#fff;font-size:1.05rem">参与前准备清单</h3>
+          <ul class="check-list" style="margin-top:.6rem">
+            <li style="color:#dbe9f3">事件发生的具体时间与地点</li>
+            <li style="color:#dbe9f3">可核对的票据、截图或照片</li>
+            <li style="color:#dbe9f3">一个用于接收回执的联系渠道</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>关注爆料活动</h3>
+        <p>我们相信，公开、克制、可核查的信息流转，能让每一次关注真正落地。关注爆料活动持续整理线索、核验事实、公示结果。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">活动定位</a></li>
+          <li><a href="#agenda">近期日程</a></li>
+          <li><a href="#cases">爆料案例</a></li>
+          <li><a href="#rights">爆料人权益</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#join">提交线索</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#cases">案例检索</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与更新</h3>
+        <ul>
+          <li>线索回执通道：回执以编号形式推送</li>
+          <li>活动公告：每周五更新</li>
+          <li>当前轮次：2026 冬季</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 关注爆料活动 · 线索征集与资讯追踪平台</span>
+      <span>页面更新日期：2026/12/24</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"关注爆料活动",
+  "url":"https://www.guanzhubaoliao.example/",
+  "description":"关注爆料活动官方平台，提供爆料线索征集、活动日程发布、爆料人权益说明与资讯追踪。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"关注爆料活动",
+    "description":"面向公众的线索征集与核查平台"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.guanzhubaoliao.example/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var links = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  links.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      links.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 案例筛选 + 搜索 */
+  var grid = document.getElementById('caseGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.case-card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var note = document.getElementById('resultNote');
+  var searchInput = document.getElementById('caseSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.dataset.tags || '');
+      var text = (card.dataset.title + ' ' + tags + ' ' + card.textContent).toLowerCase();
+      var tagMatch = activeFilter === 'all' || tags.indexOf(activeFilter) > -1;
+      var kwMatch = kw === '' || text.indexOf(kw) > -1;
+      var ok = tagMatch && kwMatch;
+      card.style.display = ok ? '' : 'none';
+      if(ok) visible++;
+    });
+    var empty = grid.querySelector('.empty-state');
+    if(visible === 0){
+      if(!empty){
+        empty = document.createElement('div');
+        empty.className = 'empty-state';
+        empty.textContent = '没有匹配的案例，试试更换标签或关键词，例如“收费”“维修”“配送”。';
+        grid.appendChild(empty);
+      }
+    } else if(empty){
+      empty.remove();
+    }
+    note.textContent = '当前展示 ' + visible + ' 条公开案例' + (kw ? '（关键词：' + searchInput.value.trim() + '）' : '');
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    showToast(searchInput.value.trim() ? '已按关键词筛选案例' : '已展示全部案例');
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); showToast('已按关键词筛选案例'); }
+  });
+
+  /* 点赞 / 收藏 / 复制 */
+  document.addEventListener('click', function(e){
+    var like = e.target.closest('.like-btn');
+    if(like){
+      var countEl = like.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10);
+      var pressed = like.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        countEl.textContent = n - 1;
+        like.setAttribute('aria-pressed','false');
+        like.classList.remove('liked');
+        like.querySelector('span').textContent = '♥';
+      } else {
+        countEl.textContent = n + 1;
+        like.setAttribute('aria-pressed','true');
+        like.classList.add('liked');
+        like.querySelector('span').textContent = '♥';
+        showToast('已标记为有帮助');
+      }
+      return;
+    }
+    var save = e.target.closest('.save-btn');
+    if(save){
+      var pressedSave = save.getAttribute('aria-pressed') === 'true';
+      save.setAttribute('aria-pressed', pressedSave ? 'false' : 'true');
+      save.classList.toggle('saved', !pressedSave);
+      save.textContent = pressedSave ? '☆ 收藏' : '★ 已收藏';
+      showToast(pressedSave ? '已取消收藏' : '已收藏该案例');
+      return;
+    }
+    var copy = e.target.closest('.copy-btn');
+    if(copy){
+      var text = copy.dataset.copy || location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          showToast('案例链接已复制到剪贴板');
+        }, function(){
+          showToast('复制失败，请手动选择链接复制');
+        });
+      } else {
+        showToast('当前环境不支持自动复制，请手动复制链接');
+      }
+      return;
+    }
+  });
+
+  /* FAQ 折叠 */
+  var faqBtns = document.querySelectorAll('.faq-q');
+  faqBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var panel = btn.nextElementSibling;
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      if(expanded){
+        panel.style.maxHeight = '0px';
+        btn.setAttribute('aria-expanded','false');
+      } else {
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 参与意向 / 分享提示 */
+  document.getElementById('joinBtn').addEventListener('click', function(){
+    showToast('本轮线索征集将于 2026/12/31 截止，请准备好时间、地点与凭证');
+  });
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({
+        title:'关注爆料活动',
+        text:'2026 冬季线索征集进行中，欢迎提交可核查的真实线索。',
+        url: location.href
+      }).catch(function(){});
+    } else {
+      showToast('已生成分享提示：关注爆料活动 2026 冬季线索征集进行中');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  var ticking = false;
+  window.addEventListener('scroll', function(){
+    if(!ticking){
+      window.requestAnimationFrame(function(){
+        toTop.classList.toggle('show', window.scrollY > 480);
+        ticking = false;
+      });
+      ticking = true;
+    }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
