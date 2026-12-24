@@ -1,0 +1,693 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>pr精品 k频道_精品PR内容精选_品牌传播与K频道观察</title>
+<meta name="description" content="pr精品 k频道专注精品PR内容策划与传播，汇集K频道精品案例、行业观察与发布节奏建议，提供实用可落地的品牌传播参考。">
+<meta name="keywords" content="pr精品,k频道,精品PR,PR传播,品牌内容策划">
+<meta name="author" content="pr精品 k频道">
+<meta property="og:title" content="pr精品 k频道_精品PR内容精选_品牌传播与K频道观察">
+<meta property="og:description" content="pr精品 k频道专注精品PR内容策划与传播，汇集K频道精品案例、行业观察与发布节奏建议，提供实用可落地的品牌传播参考。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f5f8b;
+  --brand-dark:#143f5e;
+  --brand-light:#e8f2f8;
+  --accent:#e0703c;
+  --ink:#1c2733;
+  --muted:#5b6b7a;
+  --line:#d9e4ec;
+  --bg:#f5f9fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(20,63,94,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+.wrap{width:min(1140px,92vw);margin:0 auto}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(245,249,252,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.02em;color:var(--brand-dark);white-space:nowrap}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--card);color:var(--brand-dark);
+  border-radius:10px;padding:.4rem .7rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid rgba(224,112,60,.55);outline-offset:2px}
+.main-nav ul{list-style:none;display:flex;gap:1.4rem;margin:0;padding:0}
+.main-nav a{color:var(--ink);font-weight:600;font-size:.96rem;padding:.2rem 0;border-bottom:2px solid transparent}
+.main-nav a:hover,.main-nav a.active{color:var(--brand);border-bottom-color:var(--accent)}
+/* hero */
+.hero{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand) 62%,#2b7aa8);
+  color:#fff;padding:4.2rem 0 3.4rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-10vw;width:38vw;height:38vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(224,112,60,.38),rgba(224,112,60,0) 68%);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.9rem,4vw,3rem);line-height:1.25;margin:0 0 1rem;font-weight:800}
+.hero p.lead{font-size:1.05rem;max-width:34em;color:#e6f1f8;margin:0 0 1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.9rem}
+.btn{
+  display:inline-block;border-radius:999px;padding:.7rem 1.5rem;font-weight:700;font-size:.95rem;
+  transition:transform .2s ease,box-shadow .2s ease,background .2s ease;cursor:pointer;border:none;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 6px 18px rgba(224,112,60,.35)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none;box-shadow:0 10px 24px rgba(224,112,60,.45)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none}
+.hero-figure{border-radius:20px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.28);transform:rotate(1.2deg)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+/* sections */
+section{padding:3.4rem 0}
+.sec-head{margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:0 0 .4rem;color:var(--brand-dark)}
+.sec-head p{margin:0;color:var(--muted);max-width:46em}
+.kicker{display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.12em;color:var(--accent);text-transform:uppercase;margin-bottom:.4rem}
+/* cards */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 38px rgba(20,63,94,.16);border-color:#b9d4e6}
+.card img{aspect-ratio:16/10;object-fit:cover}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card h3{margin:0;font-size:1.08rem;color:var(--brand-dark);line-height:1.45}
+.card p{margin:0;color:var(--muted);font-size:.94rem}
+.tag{
+  align-self:flex-start;font-size:.75rem;font-weight:700;color:var(--brand);
+  background:var(--brand-light);border-radius:999px;padding:.18rem .7rem;
+}
+.meta-row{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);font-size:.85rem;color:var(--muted)}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28rem .75rem;
+  font-size:.82rem;color:var(--muted);cursor:pointer;transition:all .18s ease;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.on{background:#fdebe1;border-color:var(--accent);color:var(--accent);font-weight:700}
+.fav-btn.on{background:var(--brand-light);border-color:var(--brand);color:var(--brand);font-weight:700}
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem 1rem;
+  font-size:.88rem;color:var(--muted);cursor:pointer;transition:all .18s ease;font-weight:600;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.5rem;background:#fff;
+  border:1px solid var(--line);border-radius:999px;padding:.35rem .9rem;
+}
+.search-box input{border:none;outline:none;font-size:.92rem;width:11rem;background:transparent;color:var(--ink)}
+.no-result{display:none;text-align:center;padding:2rem 1rem;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+/* stats strip */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem 1.2rem;box-shadow:var(--shadow)}
+.stat{text-align:center}
+.stat strong{display:block;font-size:1.7rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.88rem;color:var(--muted)}
+/* article list */
+.article-row{
+  display:grid;grid-template-columns:220px 1fr;gap:1.3rem;background:var(--card);
+  border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+  transition:transform .2s ease,box-shadow .2s ease;margin-bottom:1.2rem;
+}
+.article-row:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(20,63,94,.14)}
+.article-row img{height:100%;min-height:150px;object-fit:cover}
+.article-content{padding:1.1rem 1.3rem}
+.article-content h3{margin:0 0 .4rem;font-size:1.15rem;color:var(--brand-dark)}
+.article-content p{margin:0 0 .7rem;color:var(--muted);font-size:.94rem}
+.article-foot{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;font-size:.84rem;color:var(--muted)}
+/* faq */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;padding:1rem 1.2rem;
+  font-size:1rem;font-weight:700;color:var(--brand-dark);cursor:pointer;display:flex;
+  justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q .plus{color:var(--accent);font-size:1.25rem;transition:transform .2s ease}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;color:var(--muted);font-size:.94rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1rem}
+/* contact panel */
+.panel{
+  background:linear-gradient(120deg,#123a56,#1f5f8b);color:#fff;border-radius:20px;
+  padding:2.4rem;display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.panel h2{margin:0 0 .7rem;font-size:1.5rem}
+.panel p{margin:0 0 1.2rem;color:#dbebf5;font-size:.96rem}
+/* footer */
+.site-footer{background:#0e2c41;color:#c5d8e6;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer p,.site-footer li{font-size:.9rem;color:#a9c3d5}
+.site-footer ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:.35rem}
+.site-footer a{color:#c5d8e6}
+.site-footer a:hover{color:#fff}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8aa7bc;text-align:center}
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);transition:all .28s ease;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(12,30,44,.55);display:none;align-items:center;
+  justify-content:center;padding:1rem;z-index:100;
+}
+.modal.show{display:flex}
+.modal-card{background:#fff;border-radius:16px;max-width:460px;width:100%;padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.3)}
+.modal-card h3{margin:0 0 .6rem;color:var(--brand-dark)}
+.modal-card p{color:var(--muted);font-size:.93rem;margin:0 0 1rem}
+.modal-actions{display:flex;gap:.7rem;justify-content:flex-end}
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.2rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(31,95,139,.4);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:60;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{transform:translateY(-3px);background:var(--brand-dark)}
+/* responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-figure{transform:none;max-width:520px}
+  .panel{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;box-shadow:var(--shadow)}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:0;padding:.5rem .9rem}
+  .main-nav a{display:block;padding:.7rem .2rem;border-bottom:1px solid var(--line)}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .article-row{grid-template-columns:1fr}
+  .article-row img{height:170px}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+  .panel{padding:1.6rem}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"pr精品 k频道",
+  "alternateName":"pr精品 精品PR内容精选频道",
+  "url":"https://www.prjingpin-kchannel.example/",
+  "description":"pr精品 k频道专注精品PR内容策划与传播，汇集K频道精品案例、行业观察与发布节奏建议。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"pr精品 k频道",
+    "logo":"https://www.prjingpin-kchannel.example/logo.png"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-bar">
+    <a class="logo" href="#top">pr精品<span>k频道</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">频道定位</a></li>
+        <li><a href="#works">精品案例</a></li>
+        <li><a href="#insight">内容观察</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">合作入口</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">PR精品 · K频道</span>
+        <h1>pr精品 k频道：让每一次品牌传播都值得被认真对待</h1>
+        <p class="lead">这里沉淀精品PR内容策划方法、K频道精选传播案例与发布节奏建议，帮助品牌在有限资源下做出更有质感的声量，而不是更嘈杂的声音。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">查看精品案例</a>
+          <a class="btn btn-ghost" href="#about">了解频道定位</a>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=900&q=70" alt="pr精品 k频道团队在会议桌前讨论精品PR内容策划方案">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">频道定位</span>
+        <h2>为什么是 pr精品 k频道</h2>
+        <p>我们把“精品”当作筛选标准，把“K频道”当作持续观察的窗口。频道内容围绕品牌内容的质感、节奏与可信度展开，强调每一个选题都经得起推敲。</p>
+      </div>
+      <div class="stats" aria-label="频道数据概览">
+        <div class="stat"><strong>480+</strong><span>精品PR案例归档</span></div>
+        <div class="stat"><strong>26</strong><span>行业观察专题</span></div>
+        <div class="stat"><strong>12</strong><span>月度发布节奏模板</span></div>
+        <div class="stat"><strong>96%</strong><span>读者认为内容可直接参考</span></div>
+      </div>
+      <div class="grid grid-3" style="margin-top:1.5rem">
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">选题标准</span>
+            <h3>先判断值不值得说</h3>
+            <p>不是所有动态都适合对外发声。pr精品 k频道优先梳理具备信息增量、可验证细节与长期引用价值的选题，减少一次性消耗式传播。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">表达方式</span>
+            <h3>让信息有层次地落地</h3>
+            <p>标题、首段、证据与结论各司其职，避免空泛形容。K频道风格强调清晰结构，让读者在三句话内理解品牌想传递的核心变化。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">节奏管理</span>
+            <h3>按周期而非按情绪发布</h3>
+            <p>围绕季度节点、产品发布窗口与行业事件建立稳定节奏，把单次投入拆成可累积的传播资产，这是精品PR长期有效的关键。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">精品案例</span>
+        <h2>pr精品 k频道精选传播案例</h2>
+        <p>以下案例来自不同行业的公开传播实践整理，可按主题筛选或直接搜索关键词。每条案例都附带可复用的执行要点。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="product">产品发布</button>
+        <button class="chip" data-filter="brand">品牌叙事</button>
+        <button class="chip" data-filter="event">事件传播</button>
+        <div class="search-box">
+          <label for="searchInput" style="font-size:.85rem;color:var(--muted)">搜索</label>
+          <input id="searchInput" type="search" placeholder="输入关键词，如 发布 / 叙事" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="caseGrid">
+        <article class="card" data-cat="product" data-title="新品发布前的三轮内容预热">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=700&q=70" alt="pr精品 k频道记录的新品发布预热内容策划会议场景">
+          <div class="card-body">
+            <span class="tag">产品发布</span>
+            <h3>新品发布前的三轮内容预热</h3>
+            <p>用行业洞察、研发细节、使用场景三层内容递进铺垫，发布日当天声量自然抬升，而不是依赖单次集中投放。</p>
+            <div class="meta-row">
+              <button class="like-btn" data-like="12">♥ 12</button>
+              <button class="fav-btn" data-fav="1">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="brand" data-title="品牌叙事里的三个可信细节">
+          <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=700&q=70" alt="团队成员在白板前梳理品牌叙事细节的pr精品 k频道工作场景">
+          <div class="card-body">
+            <span class="tag">品牌叙事</span>
+            <h3>品牌叙事里的三个可信细节</h3>
+            <p>时间节点、人物选择和结果数据，是让品牌故事站得住的三块基石。K频道案例复盘展示了如何把它们放进同一篇文本。</p>
+            <div class="meta-row">
+              <button class="like-btn" data-like="9">♥ 9</button>
+              <button class="fav-btn" data-fav="2">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="event" data-title="行业活动中的第二现场">
+          <img src="https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&w=700&q=70" alt="行业活动现场观众席与演讲台，对应pr精品 k频道事件传播案例">
+          <div class="card-body">
+            <span class="tag">事件传播</span>
+            <h3>行业活动中的第二现场</h3>
+            <p>把主会场之外的圆桌、花絮与幕后整理成连续短内容，让无法到场的读者也能获得信息增量，延长活动生命周期。</p>
+            <div class="meta-row">
+              <button class="like-btn" data-like="15">♥ 15</button>
+              <button class="fav-btn" data-fav="3">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="product" data-title="参数之外的体验说明">
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=700&q=70" alt="pr精品 k频道工作台上展示产品体验说明与传播资料">
+          <div class="card-body">
+            <span class="tag">产品发布</span>
+            <h3>参数之外的体验说明</h3>
+            <p>当竞品参数趋同，体验描述就成为差异来源。用真实使用节奏替代罗列式介绍，读者理解成本明显降低。</p>
+            <div class="meta-row">
+              <button class="like-btn" data-like="7">♥ 7</button>
+              <button class="fav-btn" data-fav="4">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="brand" data-title="长期栏目化的内容资产">
+          <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=700&q=70" alt="pr精品 k频道长期栏目化的内容资产规划与整理场景">
+          <div class="card-body">
+            <span class="tag">品牌叙事</span>
+            <h3>长期栏目化的内容资产</h3>
+            <p>把零散稿件收拢为固定栏目，用统一的命名与视觉语言持续更新，读者对品牌的认知会随栏目积累而逐渐清晰。</p>
+            <div class="meta-row">
+              <button class="like-btn" data-like="11">♥ 11</button>
+              <button class="fav-btn" data-fav="5">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="event" data-title="舆情窗口期的回应结构">
+          <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=700&q=70" alt="pr精品 k频道整理舆情窗口期回应结构的工作环境">
+          <div class="card-body">
+            <span class="tag">事件传播</span>
+            <h3>舆情窗口期的回应结构</h3>
+            <p>澄清事实、给出动作、说明时间表，三步结构比情绪化表态更能稳住预期。K频道建议在平时就备好回应框架。</p>
+            <div class="meta-row">
+              <button class="like-btn" data-like="13">♥ 13</button>
+              <button class="fav-btn" data-fav="6">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">未找到匹配的案例，试试其他关键词，或切换到“全部”查看。</p>
+    </div>
+  </section>
+
+  <section id="insight">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">内容观察</span>
+        <h2>K频道近期观察与发布节奏建议</h2>
+        <p>我们持续跟踪精品PR内容的表达变化，以下观察来自近期整理，适合作为月度传播计划的参考。</p>
+      </div>
+
+      <article class="article-row">
+        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=600&q=70" alt="团队围绕数据图表讨论精品PR传播效果">
+        <div class="article-content">
+          <h3>从曝光口径转向理解口径</h3>
+          <p>越来越多品牌开始把“读者是否说人话地描述了这次传播”作为复盘指标。pr精品 k频道建议在复盘会上固定问一句：如果只能留下一条信息，她是什么？这个提问能快速筛掉无效表达。</p>
+          <div class="article-foot">
+            <span>观察周期：2026年12月</span>
+            <button class="like-btn" data-like="8">♥ 8</button>
+            <button class="fav-btn" data-fav="7">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="article-row">
+        <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=600&q=70" alt="pr精品 k频道成员讨论月度发布节奏与内容排期">
+        <div class="article-content">
+          <h3>月度节奏比年度规划更容易执行</h3>
+          <p>年度规划容易停留在口号，而月度节奏能落到具体日期与负责人。K频道整理的做法是：每月确定一个主线主题，再围绕主题安排三到四次小体量内容，彼此之间保持内容链条的连贯。</p>
+          <div class="article-foot">
+            <span>观察周期：2026年11月</span>
+            <button class="like-btn" data-like="10">♥ 10</button>
+            <button class="fav-btn" data-fav="8">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="article-row">
+        <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=600&q=70" alt="pr精品 k频道编辑校对精品PR稿件细节">
+        <div class="article-content">
+          <h3>校对环节决定精品的内容下限</h3>
+          <p>名称、时间、数据与引用来源的核对，往往决定一篇稿件能否被长期引用。pr精品 k频道在案例复盘中反复验证：提前留出一轮独立校对，比在发布后补救更省力，也更能维护品牌可信度。</p>
+          <div class="article-foot">
+            <span>观察周期：2026年10月</span>
+            <button class="like-btn" data-like="6">♥ 6</button>
+            <button class="fav-btn" data-fav="9">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="faq" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问答</span>
+        <h2>关于 pr精品 k频道 的常见疑问</h2>
+        <p>点击问题展开答案，内容围绕内容筛选、案例参考与合作方式展开。</p>
+      </div>
+
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">pr精品 k频道 的内容来源是什么？<span class="plus">+</span></button>
+          <div class="faq-a"><p>内容主要来自公开传播实践的整理与分析，并结合频道编辑团队对内容结构、发布节奏的长期观察。所有案例都会标注主题与可复用要点，方便读者对照自身情况参考。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何判断一个选题是否足够“精品”？<span class="plus">+</span></button>
+          <div class="faq-a"><p>可以从信息增量、可验证细节、长期引用价值三个角度判断。如果一个选题无法回答“读者看完多知道了什么”，那么它更适合内部沟通，而不适合对外传播。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">小团队资源有限，如何安排发布节奏？<span class="plus">+</span></button>
+          <div class="faq-a"><p>建议以月为单位设定一条主线，集中资源完成一次深度内容，再配合两到三次轻量更新。K频道案例中，稳定的小步节奏通常比偶发的大动作更容易形成持续认知。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">频道是否接受案例投稿或内容合作？<span class="plus">+</span></button>
+          <div class="faq-a"><p>接受。可在页面底部合作入口提交简要信息，说明主题方向、可公开范围与期望时间。编辑团队会在核对内容价值后回复下一步安排。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="panel">
+        <div>
+          <h2>把下一个精品选题交给 K频道</h2>
+          <p>如果你正在筹备新品发布、品牌更新或行业活动传播，欢迎与 pr精品 k频道 编辑团队沟通。我们会先判断内容是否值得说，再讨论怎么说。</p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" id="openModal">获取合作信息</button>
+            <button class="btn btn-ghost" id="copyLink">复制本页链接</button>
+          </div>
+        </div>
+        <figure style="margin:0;border-radius:16px;overflow:hidden;box-shadow:0 16px 40px rgba(0,0,0,.28)">
+          <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=700&q=70" alt="pr精品 k频道编辑团队与客户沟通精品PR内容合作">
+        </figure>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>pr精品 k频道</h3>
+        <p>专注精品PR内容策划与传播观察，以清晰的判断标准与稳定的发布节奏，帮助品牌建立可持续的传播资产。频道内容持续更新，欢迎收藏常看。</p>
+      </div>
+      <div>
+        <h3>频道栏目</h3>
+        <ul>
+          <li><a href="#about">频道定位</a></li>
+          <li><a href="#works">精品案例</a></li>
+          <li><a href="#insight">内容观察</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与说明</h3>
+        <ul>
+          <li>合作邮箱：editor@prjingpin-kchannel.example</li>
+          <li>内容更新：每月中旬</li>
+          <li>页面更新时间：2026年12月24日</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">© 2026 pr精品 k频道 · 页面内容用于传播实践参考</div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <h3 id="modalTitle">合作信息</h3>
+    <p>pr精品 k频道 合作沟通流程：先提交主题方向与可公开范围，编辑团队评估内容价值后，于三个工作日内回复具体安排。可先通过页面案例了解频道的表达风格。</p>
+    <div class="modal-actions">
+      <button class="btn btn-primary" id="closeModal">知道了</button>
+    </div>
+  </div>
+</div>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* 案例筛选与搜索 */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#caseGrid .card');
+  var searchInput=document.getElementById('searchInput');
+  var noResult=document.getElementById('noResult');
+  var currentCat='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var catOk=currentCat==='all'||card.dataset.cat===currentCat;
+      var text=(card.dataset.title+' '+card.textContent).toLowerCase();
+      var kwOk=!kw||text.indexOf(kw)>-1;
+      var show=catOk&&kwOk;
+      card.style.display=show?'flex':'none';
+      if(show)visible++;
+    });
+    noResult.style.display=visible?'none':'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentCat=chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var base=parseInt(btn.dataset.like,10);
+      var on=btn.classList.toggle('on');
+      btn.textContent=on?('♥ '+(base+1)):('♥ '+base);
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制到剪贴板');
+      },function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('本页链接已复制到剪贴板');}
+      catch(e){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 合作弹窗 */
+  var modal=document.getElementById('modal');
+  document.getElementById('openModal').addEventListener('click',function(){
+    modal.classList.add('show');
+  });
+  document.getElementById('closeModal').addEventListener('click',function(){
+    modal.classList.remove('show');
+  });
+  modal.addEventListener('click',function(e){
+    if(e.target===modal)modal.classList.remove('show');
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape')modal.classList.remove('show');
+  });
+
+  /* 回到顶部 */
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    backTop.classList.toggle('show',window.scrollY>420);
+  });
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks=document.querySelectorAll('.main-nav a');
+  var sections=['about','works','insight','faq','contact'].map(function(id){return document.getElementById(id);});
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+120;
+    var activeId='';
+    sections.forEach(function(sec){
+      if(sec&&sec.offsetTop<=pos)activeId=sec.id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active',a.getAttribute('href')==='#'+activeId);
+    });
+  });
+})();
+</script>
+</body>
+</html>
